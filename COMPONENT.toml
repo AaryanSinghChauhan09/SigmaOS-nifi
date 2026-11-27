@@ -1,0 +1,5 @@
+[component]
+name = "SigmaOS-nifi"
+version = "0.1.0"
+category = "etl"
+description = "SigmaOS Apache NiFi — automated dataflow management & routing"
