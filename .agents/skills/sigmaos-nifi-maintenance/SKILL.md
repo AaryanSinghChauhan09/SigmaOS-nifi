@@ -1,6 +1,6 @@
 ---
 name: sigmaos-nifi-maintenance
-description: Maintain SigmaOS-nifi (system): SigmaOS Apache NiFi — automated dataflow management & routing
+description: "Maintain SigmaOS-nifi (system): SigmaOS Apache NiFi — automated dataflow management & routing"
 ---
 
 # SigmaOS-nifi Maintenance & Parity Skill
