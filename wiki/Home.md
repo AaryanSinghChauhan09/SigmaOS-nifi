@@ -4,7 +4,7 @@ SigmaOS Apache NiFi — automated dataflow management & routing
 
 ## Overview
 
-`SigmaOS-nifi` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-nifi` — SigmaOS Apache NiFi — automated dataflow management & routing. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
