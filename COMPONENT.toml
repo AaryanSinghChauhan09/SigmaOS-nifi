@@ -3,6 +3,7 @@ name = "SigmaOS-nifi"
 version = "0.1.0"
 category = "etl"
 description = "SigmaOS Apache NiFi — automated dataflow management & routing"
+language = "rust"
 license = "GPL-3.0-or-later"
 
 [consolidation]
